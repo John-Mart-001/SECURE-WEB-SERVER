@@ -1,0 +1,23 @@
+
+**SSHD CONFIG**
+
+
+# Disable root login
+PermitRootLogin no
+
+# Disable password authentication
+PasswordAuthentication no
+
+# Enable public key authentication
+PubkeyAuthentication yes
+
+# (Optional) Disable empty passwords
+PermitEmptyPasswords no
+
+# (Optional) Limit authentication attempts
+MaxAuthTries 3
+
+# (Optional) Disable X11 forwarding
+X11Forwarding no
+
+
